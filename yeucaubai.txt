@@ -1,0 +1,38 @@
+
+
+Nhân viên bán hàng (Staff):
+
+
+
+Đăng nhập/Đăng xuất.
+
+Lọc & Tìm kiếm: Tìm đồng hồ theo tên, loại hoặc khoảng giá để tư vấn.
+
+Lập hóa đơn: Chọn đồng hồ khách mua -> Nhập số lượng -> Tính tiền(tự động) -> Lưu hóa đơn (Hệ thống tự trừ tồn kho). Xem lại hóa đơn.Quản lý khách hàng
+
+Quản lý (Manager): tất cả các chức năng của nhân viên
+
+
+
+Quản lý sản phẩm: Thêm đồng hồ mới, sửa thông tin, xóa (hoặc ẩn) sản phẩm, lọc(loại, khoảng giá), 
+cập nhật trạng thái.
+
+Quản lý loại: Thêm/Sửa/xóa/tìm kiếm các loại đồng hồ (Cơ, Pin, thông minh, nam ,nữ).
+
+Thống kê: Xem danh sách hóa đơn, tính tổng doanh thu,lọc hóa đơn,danh thu theo ngày/tháng.
+
+
+Tổng kết:
+Bây giờ MainForm của bạn đã cực kỳ mạnh mẽ:
+
+Giao diện: Xanh dương nhạt, chuyên nghiệp, Sidebar đổi màu khi hover.
+
+Bảng: Tự động hiện ảnh, tiêu đề in đậm, cột ID gọn gàng.
+
+Tương tác: Click trực tiếp vào nút SỬA/XÓA trên từng dòng để điều hướng.
+
+Tính năng: Đầy đủ bộ lọc theo tên, loại và giá.
+
+Bước cuối cùng: Bạn cần cập nhật IWatchService.java và WatchServiceImpl.java để thêm các hàm deleteWatch, updateWatch, và filterWatches thì các nút trên mới thực sự tác động được vào Database nhé!
+
+Bạn có muốn mình giúp viết code cho các hàm xử lý Database (DAO) này ở phía Server không?
